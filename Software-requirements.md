@@ -2,7 +2,7 @@
 * .Net 6
 * Visual Studio
 * xUnit
-* Moq
+* [Moq](https://github.com/moq/moq)
 
 ## API testing
 * [Postman](https://www.postman.com/)
