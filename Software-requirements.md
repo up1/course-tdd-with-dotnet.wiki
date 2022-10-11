@@ -1,4 +1,4 @@
-## Developer with C#
+## Develop with C#
 * .Net 6
 * Visual Studio
 * xUnit
