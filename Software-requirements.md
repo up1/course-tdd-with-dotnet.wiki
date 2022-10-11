@@ -14,6 +14,7 @@
 
 ## [Robotframework](https://robotframework.org/)
 * [Python 3+](https://www.python.org/downloads/)
+* [VS Code](https://code.visualstudio.com/)
 
 Install Robotframework
 ```
