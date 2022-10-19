@@ -43,15 +43,7 @@ $dotnet run --project src/src.csproj
 ### Add [PactNet](https://github.com/pact-foundation/pact-net) library to test project
 ```
 # Windows
-$dotnet add package PactNet.Windows
-
-# OSX
-$dotnet add package PactNet.OSX
-
-# Linux
-$dotnet add package PactNet.Linux.x64
-# Or...
-$dotnet add package PactNet.Linux.x86
+$dotnet add package PactNet
 ```
 
 ### Step 5 :: Write contract test in consumer side (Generate contract file from test)
