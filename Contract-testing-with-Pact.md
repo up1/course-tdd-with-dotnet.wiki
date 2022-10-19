@@ -18,3 +18,9 @@ Endpoint of provider
 ```
 $dotnet add package Microsoft.AspNetCore.Mvc.Testing
 ```
+
+### Step 3 :: run test for controller testing
+```
+$cd ServiceA
+$dotnet test
+```
