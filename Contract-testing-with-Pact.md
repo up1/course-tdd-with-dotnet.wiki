@@ -27,7 +27,14 @@ $dotnet test
 
 ### Step 4 :: Create Consumer 1 with Console app
 
+Run Service A
+```
+$cd ServiceA
+$dotnet run --project src/src.csproj
+```
+
 Run consumer
 ```
+$cd Consumer1
 $dotnet run --project src/src.csproj
 ```
