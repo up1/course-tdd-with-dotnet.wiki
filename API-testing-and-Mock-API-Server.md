@@ -7,7 +7,7 @@
 $newman run file.json
 ```
 
-## Mock API
+## Mock API Server
 * [Stubby for node](https://github.com/mrak/stubby4node)
 
 ```
