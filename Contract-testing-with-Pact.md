@@ -42,7 +42,6 @@ $dotnet run --project src/src.csproj
 ```
 ### Add [PactNet](https://github.com/pact-foundation/pact-net) library to test project
 ```
-# Windows
 $dotnet add package PactNet
 ```
 
@@ -174,5 +173,11 @@ Contract file
 
 ### Step 6 :: Publish contract file to Pact Broker
 
+
 ### Step 7 :: Use contract file in provider side
+
+Add [PactNet](https://github.com/pact-foundation/pact-net) library to test project
+```
+$dotnet add package PactNet
+```
 
