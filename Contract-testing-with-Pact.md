@@ -24,3 +24,10 @@ $dotnet add package Microsoft.AspNetCore.Mvc.Testing
 $cd ServiceA
 $dotnet test
 ```
+
+### Step 4 :: Create Consumer 1 with Console app
+
+Run consumer
+```
+$dotnet run --project src/src.csproj
+```
