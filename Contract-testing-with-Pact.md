@@ -40,7 +40,7 @@ Run consumer
 $cd Consumer1
 $dotnet run --project src/src.csproj
 ```
-### Add `PactNet` library to test project
+### Add [PactNet](https://github.com/pact-foundation/pact-net) library to test project
 ```
 # Windows
 $dotnet add package PactNet.Windows
@@ -55,7 +55,8 @@ $dotnet add package PactNet.Linux.x86
 ```
 
 ### Step 5 :: Write contract test in consumer side (Generate contract file from test)
-
+* Create and Start Mock API server
+* Write consumer tests to generate a contract file (JSON file)
 
 ### Step 6 :: Publish contract file to Pact Broket
 
