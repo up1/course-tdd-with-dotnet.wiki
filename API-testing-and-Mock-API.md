@@ -23,3 +23,4 @@ Access to apis
 * https://wiremock.org/
 * https://www.npmjs.com/package/json-server
 * https://learning.postman.com/docs/designing-and-developing-your-api/mocking-data/setting-up-mock/
+* https://github.com/azagniotov/stubby4j
