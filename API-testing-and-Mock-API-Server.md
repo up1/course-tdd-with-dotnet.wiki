@@ -4,6 +4,7 @@
 * [Newman](https://www.npmjs.com/package/newman) :: postman cli to run a collections
 
 ```
+$npm install -g newman
 $newman run file.json
 ```
 
@@ -11,6 +12,7 @@ $newman run file.json
 * [Stubby for node](https://github.com/mrak/stubby4node)
 
 ```
+$npm install -g stubby
 $stubby -d api.yml
 ```
 Access to apis
