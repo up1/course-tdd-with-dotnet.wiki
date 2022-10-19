@@ -119,11 +119,60 @@ namespace tests
 
     }
 }
-
-
 ```
 
-### Step 6 :: Publish contract file to Pact Broket
+Run test
+```
+$dotnet test
+```
+
+Contract file
+```
+{
+  "consumer": {
+    "name": "Consumer1"
+  },
+  "interactions": [
+    {
+      "description": "A GET request to get user",
+      "providerStates": [
+        {
+          "name": "Get user by id '1'"
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "path": "/api/user/1"
+      },
+      "response": {
+        "body": {
+          "Age": 99,
+          "Id": 1,
+          "Name": "Mock name"
+        },
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "status": 200
+      }
+    }
+  ],
+  "metadata": {
+    "pactRust": {
+      "ffi": "0.3.11",
+      "models": "0.4.5"
+    },
+    "pactSpecification": {
+      "version": "3.0.0"
+    }
+  },
+  "provider": {
+    "name": "ServiceA"
+  }
+}
+```
+
+### Step 6 :: Publish contract file to Pact Broker
 
 ### Step 7 :: Use contract file in provider side
 
