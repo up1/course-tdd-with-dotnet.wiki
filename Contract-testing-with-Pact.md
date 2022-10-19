@@ -38,3 +38,11 @@ Run consumer
 $cd Consumer1
 $dotnet run --project src/src.csproj
 ```
+
+### Step 5 :: Write contract test in consumer side (Generate contract file from test)
+
+
+### Step 6 :: Publish contract file to Pact Broket
+
+### Step 7 :: Use contract file in provider side
+
