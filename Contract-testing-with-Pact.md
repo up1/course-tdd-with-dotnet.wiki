@@ -25,7 +25,9 @@ $cd ServiceA
 $dotnet test
 ```
 
-### Step 4 :: Create Consumer 1 with Console app
+### Step 4 :: Create `Consumer 1` 
+* Console app
+* Test project with xUnit
 
 Run Service A
 ```
@@ -37,6 +39,19 @@ Run consumer
 ```
 $cd Consumer1
 $dotnet run --project src/src.csproj
+```
+### Add `PactNet` library to test project
+```
+# Windows
+$dotnet add package PactNet.Windows
+
+# OSX
+$dotnet add package PactNet.OSX
+
+# Linux
+$dotnet add package PactNet.Linux.x64
+# Or...
+$dotnet add package PactNet.Linux.x86
 ```
 
 ### Step 5 :: Write contract test in consumer side (Generate contract file from test)
