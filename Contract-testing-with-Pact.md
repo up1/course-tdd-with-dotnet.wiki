@@ -2,3 +2,13 @@
 * [Pact](https://docs.pact.io)
 * [Pact broker](https://docs.pact.io/pact_broker)
 * [How Pact work ?](https://pactflow.io/how-pact-works/?slide-1#slide-1)
+
+## Workshop with C# (net 6)
+* Consumer => Service A
+
+### Step 1 :: Create `Service A` as provider
+* Web API
+* Test project with xUnit
+
+Endpoint of provider
+* https://localhost:7072/api/user/1
