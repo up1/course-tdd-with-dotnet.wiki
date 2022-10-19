@@ -12,3 +12,9 @@
 
 Endpoint of provider
 * https://localhost:7072/api/user/1
+
+### Step 2 :: Write test case for API testing
+* Add `Microsoft.AspNetCore.Mvc.Testing` package in test project
+```
+$dotnet add package Microsoft.AspNetCore.Mvc.Testing
+```
