@@ -242,6 +242,7 @@ Go to Pact broser server = http://localhost:8000
 
 
 Publish contract from folder `/pacts` to Pact broker
+* [Pact broker client](https://github.com/pact-foundation/pact_broker-client)
 ```
 $docker compose up pact_broker_publish --remove-orphans
 
@@ -262,6 +263,7 @@ nodejs-pact_broker_publish-1 exited with code 0
 ```
 
 ### Step 7 :: Verify provider with a contract file from Pact Broker
+* [Pact broker client](https://github.com/pact-foundation/pact_broker-client)
 
 Start service A
 ```
