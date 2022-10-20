@@ -171,7 +171,7 @@ Contract file
 }
 ```
 
-### Step 6 :: Publish contract file to Pact Broker
+### Step 6 :: Publish contract file to [Pact Broker](https://docs.pact.io/pact_broker)
 
 docker-compose.yml
 ```
